@@ -1,0 +1,6 @@
+.DS_Status
+__MACOSX/
+__pycache__/
+python_intro_public_test/
+run.py
+public_tests/
